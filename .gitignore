@@ -1,0 +1,22 @@
+# ---------- Keil uVision 编译产物 ----------
+Objects/
+Listings/
+DebugConfig/
+
+# ---------- 用户专属 UI 布局（不通用） ----------
+*.uvguix.*
+
+# ---------- 日志 / 临时文件 ----------
+*.log
+*.txt
+build.bat
+
+# ---------- Windows / OneDrive 杂项 ----------
+Desktop.ini
+Thumbs.db
+~$*
+*.tmp
+
+# ---------- Python 脚本产生的临时文件 ----------
+__pycache__/
+*.pyc
